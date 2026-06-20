@@ -1,0 +1,10 @@
+.env
+__pycache__/
+temp_runs/
+.pytest_cache/
+*.log
+.git/
+arena_agent/memory/temp_test_memory_store.json
+arena_agent/memory/memory_store.json
+arena_tools.json
+C:\Users\Dhanuja\.gemini\antigravity-ide\brain\*
